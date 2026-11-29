@@ -1,0 +1,51 @@
+TWISTOON - PRESS KIT
+https://marspaladin.com/twistoon/press/
+
+FACT SHEET
+Game:          Twistoon
+Developer:     Mars Paladin LLC (solo developer)
+Publisher:     Mars Paladin LLC (self-published)
+Release date:  January 14, 2027
+Platform:      Windows 10 / 11 (64-bit), Steam
+Price:         $9.99 USD, buy once, no microtransactions
+Genre:         Cozy desktop companion / creative sandbox
+Languages:     English, Simplified Chinese, Traditional Chinese, Japanese, Korean, Russian
+Steam:         https://store.steampowered.com/app/5474870/
+Website:       https://marspaladin.com/twistoon/
+Press contact: hello@marspaladin.com
+
+SHORT DESCRIPTION
+Twist balloon toons that come alive and play on your screen. They stroll along your taskbar, stretch, chase their tails and earn you balloons. Make a postcard of your toon for a friend, hide a whisper inside, and they can put it on their own desk.
+
+LONG DESCRIPTION
+Twistoon is a cozy desktop companion from a solo developer. In a little balloon workshop you twist real balloon-animal recipes, with Follow along showing exactly where to twist and lock next, then stick on eyes and a face and let your toon out. Toons stroll along the top of your taskbar, stretch, chase their tails and put on little skits when they meet. Everything is click-through, hides during fullscreen games and videos, and Quiet mode mutes it in one click. Turn a toon into a postcard and send it to a Steam friend, who can put it on their own desk. Buy once for $9.99, no microtransactions, in 6 languages. Out January 14, 2027 on Steam.
+
+KEY FEATURES
+- Follow-along recipes: no balloon-twisting skill needed
+- Toons live on your desktop and play on their own while you work
+- Click-through and out of the way: hides during fullscreen, Quiet mode mutes it in one click
+- Postcards: send a toon to a Steam friend, with a whisper hidden inside
+- Buy once, no microtransactions, 6 languages
+
+TRAILER
+YouTube (English): https://www.youtube.com/watch?v=FH0gL78cd8g
+Watermark-free 4K file: https://drive.google.com/drive/folders/1Wl00Z8PWcSEPmy_JuL0o6XSpyrui9VZh?usp=sharing
+You are welcome to repost, cut or re-edit the trailer and use any asset in this kit for coverage.
+
+AI DISCLOSURE (same as on Steam)
+Some 2D art assets in the game and on the store page (such as stamps, frames, icons, achievement icons and some UI decorations) and one in-game music track (the cassette tape 'Westward Dash') were created with the help of AI tools, then selected and edited by the developer. All gameplay, balloon toons, 3D models, code and game design are made by the developer. The game does not generate any AI content while you play.
+
+SOCIALS
+YouTube:   https://www.youtube.com/@MarsPaladin
+X:         https://x.com/marspaladingame
+Discord:   https://discord.gg/8yZPxgpcPm
+Instagram: https://www.instagram.com/marspaladindev/
+Bilibili:  https://space.bilibili.com/7131481
+
+IN THIS ZIP
+logo/         Twistoon logo (transparent PNG) and app icon
+capsules/     Steam capsule art (main, header, vertical, library)
+screenshots/  10 in-game screenshots, 1920x1080
+trailer/      Trailer thumbnail, 1920x1080
+
+(c) 2026 Mars Paladin LLC. Twistoon is a trademark of Mars Paladin LLC.

@@ -530,3 +530,20 @@ footer {
 @media (max-width: 900px) {
   .game-hero.hero-left { align-items: center; justify-content: flex-start; padding: 18px 20px 0; background-position: 78% bottom; }
 }
+
+/* ---------- Press kit page (/twistoon/press/) ---------- */
+.press-facts { width: 100%; border-collapse: collapse; margin: 0 0 40px; background: var(--bg-card); border: 1px solid var(--silk-border); border-radius: 16px; overflow: hidden; }
+.press-facts th, .press-facts td { text-align: left; padding: 12px 20px; border-bottom: 1px solid var(--silk-border); font-size: 15px; vertical-align: top; }
+.press-facts tr:last-child th, .press-facts tr:last-child td { border-bottom: 0; }
+.press-facts th { color: var(--gold-light); font-weight: 700; width: 32%; white-space: nowrap; }
+.press-facts td { color: var(--ink-dim); }
+.press-facts a, .note-box a, .extras-list a { color: var(--gold); }
+.press-assets { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin-bottom: 40px; }
+.press-asset { background: var(--bg-card); border: 1px solid var(--silk-border); border-radius: 14px; padding: 16px; display: flex; flex-direction: column; gap: 10px; }
+.press-asset .thumb { background: #2a221a center / contain no-repeat; border-radius: 10px; aspect-ratio: 16 / 9; }
+.press-asset .meta { display: flex; justify-content: space-between; align-items: center; gap: 10px; color: var(--ink-dim); font-size: 14px; }
+@media (max-width: 720px) {
+  .press-assets { grid-template-columns: 1fr; }
+  .press-facts th { white-space: normal; width: 40%; }
+  .press-facts th, .press-facts td { padding: 10px 14px; font-size: 14px; }
+}

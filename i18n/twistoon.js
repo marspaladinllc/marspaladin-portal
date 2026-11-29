@@ -1,5 +1,5 @@
 /* Text for marspaladin.com/twistoon/. Taken from the Steam store About text (store-update/about-*.txt, 2026-11-25).
- * Release wording stays "Q1 2027". Toon word per language: en toon, zh 扭伴, tc 扭伴, ja ねじっ子, ko 꼬임이, ru крутик. */
+ * Release date: January 14, 2027 (matches the Steam store). Toon word per language: en toon, zh 扭伴, tc 扭伴, ja ねじっ子, ko 꼬임이, ru крутик. */
 window.PAGE_I18N = {
   en: {
     pageTitle: "Twistoon | Balloon toons that live on your desktop",
@@ -8,7 +8,7 @@ window.PAGE_I18N = {
     navShots: "Screenshots",
     btnWishlist: "♡ Wishlist on Steam",
     btnTrailer: "▶ Watch the Trailer",
-    heroPill: "Coming Q1 2027 on Steam · Windows",
+    heroPill: "Coming to Steam January 14, 2027 · Windows",
     lead: "Twist balloon toons that come alive and play on your screen. They stroll along your taskbar, stretch, chase their tails and earn you balloons.",
     f1Title: "Twist a toon that comes alive",
     f1Desc: "No balloon twisting skills needed: every shape in the recipe book has Follow along, which shows you step by step where to twist and where to lock next. Twist, twist, lock the ends together, and you have a balloon dog. Stick on eyes and a face, let it out, and it comes alive.",
@@ -42,7 +42,7 @@ window.PAGE_I18N = {
     navShots: "截图",
     btnWishlist: "♡ 加入 Steam 愿望单",
     btnTrailer: "▶ 看预告片",
-    heroPill: "2027 年第一季度登陆 Steam · Windows",
+    heroPill: "2027 年 1 月 14 日登陆 Steam · Windows",
     lead: "扭出活生生的扭伴，放到屏幕上陪你玩！它们在任务栏上面散步、伸懒腰、追尾巴，慢慢给你攒气球。",
     f1Title: "捏一只活生生的扭伴",
     f1Desc: "不会扭也没关系：配方书里的每个造型都能「跟着扭」，一步一步告诉你下一下扭哪儿、锁哪儿。扭一下、再扭一下，锁在一起，就是一只气球小狗。贴上眼睛和表情，放出来，它就活了。",
@@ -77,7 +77,7 @@ window.PAGE_I18N = {
     navShots: "截圖",
     btnWishlist: "♡ 加入 Steam 願望清單",
     btnTrailer: "▶ 看預告片",
-    heroPill: "2027 年第一季登陸 Steam · Windows",
+    heroPill: "2027 年 1 月 14 日登陸 Steam · Windows",
     lead: "扭出活生生的扭伴，放到螢幕上陪你玩！它們在工作列上方散步、伸懶腰、追尾巴，慢慢幫你存氣球。",
     f1Title: "捏一隻活生生的扭伴",
     f1Desc: "不會扭也沒關係：配方書裡的每個造型都能「跟著扭」，一步一步告訴你下一下扭哪裡、鎖哪裡。扭一下、再扭一下，鎖在一起，就是一隻氣球小狗。貼上眼睛和表情，放出來，它就活了。",
@@ -112,7 +112,7 @@ window.PAGE_I18N = {
     navShots: "スクリーンショット",
     btnWishlist: "♡ Steam でウィッシュリストへ",
     btnTrailer: "▶ トレーラーを見る",
-    heroPill: "2027年 第1四半期 Steam で配信予定 · Windows",
+    heroPill: "2027年1月14日 Steam で発売 · Windows",
     lead: "生きているみたいなねじっ子を作って、画面の上で遊ばせよう！タスクバーの上をおさんぽしたり、のびをしたり、しっぽを追いかけたりしながら、風船をためてくれます。",
     f1Title: "生きているみたいなねじっ子を作ろう",
     f1Desc: "ひねり方を知らなくても大丈夫。レシピ帳の形はどれも「いっしょにひねる」で、次にどこをひねって、どこをロックするかを一歩ずつ教えてくれます。ひとひねり、もうひとひねりして端をロックすれば風船のイヌ。目と表情を貼って外に出すと、動きはじめます。",
@@ -146,7 +146,7 @@ window.PAGE_I18N = {
     navShots: "스크린샷",
     btnWishlist: "♡ Steam에서 찜하기",
     btnTrailer: "▶ 트레일러 보기",
-    heroPill: "2027년 1분기 Steam 출시 예정 · Windows",
+    heroPill: "2027년 1월 14일 Steam 출시 · Windows",
     lead: "살아 움직이는 꼬임이를 만들어 화면 위에서 놀게 해 보세요! 작업 표시줄 위를 산책하고 기지개를 켜고 꼬리를 쫓으며 천천히 풍선을 모아 줘요.",
     f1Title: "살아 움직이는 꼬임이를 만들어요",
     f1Desc: "풍선을 비틀 줄 몰라도 괜찮아요. 레시피 책의 모든 모양은 '따라 하기'로 다음에 어디를 비틀고 어디를 고정할지 한 단계씩 알려 줘요. 한 번, 또 한 번 비틀고 끝을 고정하면 풍선 강아지 완성. 눈과 표정을 붙여 꺼내 주면 살아나요.",
@@ -180,7 +180,7 @@ window.PAGE_I18N = {
     navShots: "Скриншоты",
     btnWishlist: "♡ В желаемое в Steam",
     btnTrailer: "▶ Смотреть трейлер",
-    heroPill: "В Steam в I квартале 2027 · Windows",
+    heroPill: "В Steam 14 января 2027 · Windows",
     lead: "Скручивай из шариков живых крутиков, которые играют на экране. Они гуляют над панелью задач, потягиваются, гоняются за хвостом и копят тебе шарики.",
     f1Title: "Скрути живого крутика",
     f1Desc: "Уметь скручивать шарики не нужно: любую форму из книги рецептов можно собрать «По шагам», и игра покажет, где скрутить и где закрепить дальше. Скрути раз, скрути ещё, закрепи концы, и вот собачка из шарика. Приклей глаза и мордочку, выпусти её, и она оживёт.",

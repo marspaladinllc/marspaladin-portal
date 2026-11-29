@@ -4,6 +4,7 @@
  *   data-i18n-alt="key"      alt attribute
  *   data-href-<lang>="url"   per-language link (falls back to data-href-en)
  *   data-src-<lang>="url"    per-language image (falls back to data-src-en)
+ *   data-poster-<lang>="url" per-language background image (falls back to data-poster-en)
  *   data-keep-lang           internal link: ?lang=<current> is appended
  *   data-only-lang="zh tc"   shown only in these languages (hidden in the others)
  * The dropdown is built from SITE_LANGS, so a page only lists the languages it has text for in PAGE_I18N.
@@ -43,6 +44,7 @@
     });
     document.querySelectorAll('[data-href-en]').forEach(function (el) { el.href = pick(el, 'data-href-', code); });
     document.querySelectorAll('[data-src-en]').forEach(function (el) { el.src = pick(el, 'data-src-', code); });
+    document.querySelectorAll('[data-poster-en]').forEach(function (el) { el.style.backgroundImage = "url('" + pick(el, 'data-poster-', code) + "')"; });
     document.querySelectorAll('[data-keep-lang]').forEach(function (el) {
       var base = el.getAttribute('data-base') || el.getAttribute('href').split('?')[0];
       el.setAttribute('data-base', base);

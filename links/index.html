@@ -233,6 +233,79 @@
       white-space: nowrap;
     }
 
+    .game-card {
+      display: flex;
+      align-items: center;
+      gap: 13px;
+      text-decoration: none;
+      color: inherit;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 10px 14px 10px 10px;
+      box-shadow: 0 6px 18px rgba(124, 72, 42, 0.07);
+      backdrop-filter: blur(10px);
+      transition: transform 0.18s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.18s ease, background 0.18s ease, border-color 0.18s ease;
+    }
+
+    .game-card:hover {
+      transform: translateY(-2px);
+      background: var(--card-hover);
+      box-shadow: var(--shadow);
+      border-color: rgba(212, 146, 62, 0.38);
+    }
+
+    .game-thumb {
+      width: 112px;
+      height: 64px;
+      border-radius: 12px;
+      object-fit: cover;
+      flex-shrink: 0;
+      background: #eadbc8;
+      display: block;
+    }
+
+    .game-info {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .game-pill {
+      display: inline-block;
+      font-size: 10.5px;
+      font-weight: 700;
+      color: #8b5a1e;
+      background: rgba(235, 184, 96, 0.24);
+      padding: 2px 8px;
+      border-radius: 999px;
+      margin-bottom: 4px;
+    }
+
+    .game-title {
+      font-size: 15px;
+      font-weight: 800;
+      line-height: 1.2;
+      color: var(--ink);
+    }
+
+    .game-sub {
+      margin-top: 2px;
+      font-size: 12px;
+      color: var(--muted);
+      line-height: 1.35;
+    }
+
+    .game-cta {
+      flex-shrink: 0;
+      background: var(--ink);
+      color: #fffaf3;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 8px 12px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
     .section-label {
       font-size: 11.5px;
       font-weight: 700;
@@ -420,6 +493,10 @@
         width: 100%;
         text-align: center;
       }
+      .game-thumb {
+        width: 84px;
+        height: 48px;
+      }
     }
   </style>
 </head>
@@ -455,6 +532,16 @@
         </div>
         <span class="hero-cta" data-i18n="heroCta">Wishlist</span>
       </div>
+    </a>
+
+    <a class="game-card" href="https://store.steampowered.com/app/5029020/" target="_blank" rel="noopener">
+      <img class="game-thumb" id="wdThumb" src="../westward-dash/assets/capsule_en.jpg" alt="Westward Dash Steam capsule" width="112" height="64">
+      <div class="game-info">
+        <span class="game-pill" data-i18n="wdBadge">Out now on Steam</span>
+        <div class="game-title" data-i18n="wdTitle">Westward Dash</div>
+        <div class="game-sub" data-i18n="wdSub">Ink-wash board racer · 1 to 8 players</div>
+      </div>
+      <span class="game-cta" data-i18n="wdCta">Steam</span>
     </a>
 
     <div class="section-label" data-i18n="secSocial">Follow &amp; Community</div>
@@ -588,9 +675,9 @@
         <span class="mini-title" data-i18n="cardPress">Press Kit</span>
         <span class="mini-sub" data-i18n="cardPressSub">Logos &amp; screenshots</span>
       </a>
-      <a class="mini-card" href="../">
-        <span class="mini-title" data-i18n="cardStudio">Mars Paladin</span>
-        <span class="mini-sub" data-i18n="cardStudioSub">All games</span>
+      <a class="mini-card" href="../westward-dash/">
+        <span class="mini-title" data-i18n="cardWd">Westward Dash</span>
+        <span class="mini-sub" data-i18n="cardWdSub">Game page</span>
       </a>
       <a class="mini-card" href="mailto:leon@marspaladin.com">
         <span class="mini-title" data-i18n="cardEmail">Email Leon</span>
@@ -615,6 +702,10 @@
           heroTitle: "Twistoon on Steam",
           heroSub: "Twist balloon pets that live on your desktop",
           heroCta: "Wishlist",
+          wdBadge: "Out now on Steam",
+          wdTitle: "Westward Dash",
+          wdSub: "Ink-wash board racer · 1 to 8 players",
+          wdCta: "Steam",
           secSocial: "Follow & Community",
           ytMeta: "@MarsPaladin · Trailers & Shorts",
           dcMeta: "Bug reports, balloon ideas & cozy chat",
@@ -626,8 +717,8 @@
           cardTwistoonSub: "Features & trailer",
           cardPress: "Press Kit",
           cardPressSub: "Logos & screenshots",
-          cardStudio: "Mars Paladin",
-          cardStudioSub: "All games",
+          cardWd: "Westward Dash",
+          cardWdSub: "Game page",
           cardEmail: "Email Leon",
           privacy: "Privacy Policy"
         },
@@ -639,6 +730,10 @@
           heroTitle: "Twistoon（Steam ページ）",
           heroSub: "風船をひねってデスクトップで一緒に過ごそう",
           heroCta: "ウィッシュリスト",
+          wdBadge: "Steam 発売中",
+          wdTitle: "Westward Dash（斉天大ダッシュ）",
+          wdSub: "水墨画の西遊記ボードレース · 1〜8人プレイ",
+          wdCta: "Steam",
           secSocial: "SNS・コミュニティ",
           ytMeta: "@MarsPaladin · 予告編・ショート動画",
           dcMeta: "不具合報告・アイデア・まったり交流",
@@ -650,8 +745,8 @@
           cardTwistoonSub: "紹介・トレーラー",
           cardPress: "プレスキット",
           cardPressSub: "ロゴ・スクショ素材",
-          cardStudio: "Mars Paladin",
-          cardStudioSub: "作品一覧",
+          cardWd: "Westward Dash",
+          cardWdSub: "ゲーム公式ページ",
           cardEmail: "メール連絡",
           privacy: "プライバシーポリシー"
         },
@@ -663,6 +758,10 @@
           heroTitle: "《扭扭气球屋》Steam 商店页",
           heroSub: "亲手扭一只气球小宠物，住在你的桌面上",
           heroCta: "加愿望单",
+          wdBadge: "Steam 已发售",
+          wdTitle: "《齐天大冲刺》Westward Dash",
+          wdSub: "国风水墨西游竞速棋 · 1 到 8 人联机/同屏",
+          wdCta: "去 Steam",
           secSocial: "官方账号与社区",
           ytMeta: "@MarsPaladin · 预告片与短片",
           dcMeta: "反馈 Bug、提点子、玩家聊天",
@@ -670,12 +769,12 @@
           cnMore: "+ 更多中文平台",
           qqName: "QQ 玩家群",
           secMore: "官网与联系",
-          cardTwistoon: "游戏官网",
+          cardTwistoon: "扭扭气球屋官网",
           cardTwistoonSub: "玩法与预告片",
           cardPress: "媒体素材包",
           cardPressSub: "透明 Logo 与高清图",
-          cardStudio: "Mars Paladin",
-          cardStudioSub: "全部作品",
+          cardWd: "齐天大冲刺官网",
+          cardWdSub: "第一款已发售作品",
           cardEmail: "联系 Leon",
           privacy: "隐私政策"
         },
@@ -687,6 +786,10 @@
           heroTitle: "《扭扭氣球屋》Steam 商店頁",
           heroSub: "親手扭一隻氣球小寵物，住在你的桌面上",
           heroCta: "加願望單",
+          wdBadge: "Steam 已發售",
+          wdTitle: "《齊天大衝刺》Westward Dash",
+          wdSub: "國風水墨西遊競速棋 · 1 到 8 人連線/同屏",
+          wdCta: "去 Steam",
           secSocial: "官方帳號與社群",
           ytMeta: "@MarsPaladin · 預告片與短片",
           dcMeta: "回報 Bug、分享點子、輕鬆聊天",
@@ -694,12 +797,12 @@
           cnMore: "+ 更多中文平台",
           qqName: "QQ 玩家群",
           secMore: "官網與聯絡",
-          cardTwistoon: "遊戲官網",
+          cardTwistoon: "扭扭氣球屋官網",
           cardTwistoonSub: "特色與預告片",
           cardPress: "媒體素材包",
           cardPressSub: "透明 Logo 與截圖",
-          cardStudio: "Mars Paladin",
-          cardStudioSub: "全部作品",
+          cardWd: "齊天大衝刺官網",
+          cardWdSub: "第一款已發售作品",
           cardEmail: "聯絡 Leon",
           privacy: "隱私政策"
         },
@@ -711,6 +814,10 @@
           heroTitle: "Twistoon Steam 페이지",
           heroSub: "직접 꼬아 만든 풍선 펫과 바탕화면에서 함께해요",
           heroCta: "찜하기",
+          wdBadge: "Steam 출시 완료",
+          wdTitle: "Westward Dash",
+          wdSub: "수묵화 서유기 보드 레이서 · 1~8인 플레이",
+          wdCta: "Steam",
           secSocial: "SNS 및 커뮤니티",
           ytMeta: "@MarsPaladin · 트레일러 및 쇼츠",
           dcMeta: "버그 제보, 아이디어 및 커뮤니티",
@@ -722,8 +829,8 @@
           cardTwistoonSub: "소개 및 트레일러",
           cardPress: "프레스 킷",
           cardPressSub: "로고 및 스크린샷",
-          cardStudio: "Mars Paladin",
-          cardStudioSub: "모든 게임",
+          cardWd: "Westward Dash",
+          cardWdSub: "게임 공식 페이지",
           cardEmail: "이메일 문의",
           privacy: "개인정보 처리방침"
         },
@@ -735,6 +842,10 @@
           heroTitle: "Twistoon в Steam",
           heroSub: "Скручивайте питомцев из шариков прямо на рабочий стол",
           heroCta: "В желаемое",
+          wdBadge: "Уже в Steam",
+          wdTitle: "Westward Dash",
+          wdSub: "Настольная гонка в стиле туши · 1 до 8 игроков",
+          wdCta: "Steam",
           secSocial: "Соцсети и сообщество",
           ytMeta: "@MarsPaladin · Трейлеры и шортсы",
           dcMeta: "Баг-репорты, идеи и уютный чат",
@@ -746,8 +857,8 @@
           cardTwistoonSub: "Обзор и трейлер",
           cardPress: "Пресс-кит",
           cardPressSub: "Логотипы и скриншоты",
-          cardStudio: "Mars Paladin",
-          cardStudioSub: "Все игры",
+          cardWd: "Westward Dash",
+          cardWdSub: "Страница игры",
           cardEmail: "Написать Leon",
           privacy: "Политика конфиденциальности"
         }
@@ -756,6 +867,7 @@
       var cnBlock = document.getElementById("cnBlock");
       var cnToggleWrap = document.getElementById("cnToggleWrap");
       var cnToggle = document.getElementById("cnToggle");
+      var wdThumb = document.getElementById("wdThumb");
       var manualCnOpen = false;
 
       function detectLang() {
@@ -783,6 +895,7 @@
           btn.classList.toggle("active", btn.getAttribute("data-lang") === lang);
         });
         var isCn = (lang === "zh" || lang === "tc");
+        wdThumb.src = isCn ? "../westward-dash/assets/capsule_zh.jpg" : "../westward-dash/assets/capsule_en.jpg";
         if (isCn) {
           cnBlock.hidden = false;
           cnToggleWrap.hidden = true;

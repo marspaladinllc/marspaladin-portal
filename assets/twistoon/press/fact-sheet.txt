@@ -15,16 +15,18 @@ Website:       https://marspaladin.com/twistoon/
 Press contact: hello@marspaladin.com
 
 SHORT DESCRIPTION
-Twist balloon toons that come alive and play on your screen. They stroll along your taskbar, stretch, chase their tails and earn you balloons. Make a postcard of your toon for a friend, hide a whisper inside, and they can put it on their own desk.
+Twist balloon pets that come alive on your desktop while you work or relax. Resize them from big to small, click right through to your apps, chill to ASMR tapes that change the weather, and mail your friends your handmade pets as postcards with secret whispers inside.
 
 LONG DESCRIPTION
-Twistoon is a cozy desktop companion from a solo developer. In a little balloon workshop you twist real balloon-animal recipes, with Follow along showing exactly where to twist and lock next, then stick on eyes and a face and let your toon out. Toons stroll along the top of your taskbar, stretch, chase their tails and put on little skits when they meet. Everything is click-through, hides during fullscreen games and videos, and Quiet mode mutes it in one click. Turn a toon into a postcard and send it to a Steam friend, who can put it on their own desk. Buy once for $9.99, no microtransactions, in 6 languages. Out January 14, 2027 on Steam.
+Twistoon is a cozy desktop companion from a solo developer. Twist whatever you can imagine out of balloons, or follow a recipe that walks you through it step by step. Set your pet on your desk and it comes alive: it wanders around, stretches and chases its own tail. Roll the mouse wheel to shrink it to the size of a finger or grow it to fill half the screen. Your clicks go right through the pets, they hide during fullscreen games and videos, and one click makes them quiet. They slowly lose air, and your everyday typing pumps them back up (the game only counts presses, never what you type). Play a nature, sleep or focus tape and the desk island follows along with rain, snow or wind. Put a pet on a postcard, tuck a secret note in its tummy and send it to a Steam friend, who pops it with a needle to read it. Buy once for $9.99, no microtransactions, in 6 languages. Out January 14, 2027 on Steam.
 
 KEY FEATURES
 - Follow-along recipes: no balloon-twisting skill needed
-- Toons live on your desktop and play on their own while you work
-- Click-through and out of the way: hides during fullscreen, Quiet mode mutes it in one click
-- Postcards: send a toon to a Steam friend, with a whisper hidden inside
+- Balloon pets live on your desktop, in any size you like
+- Click-through and out of the way: they hide during fullscreen, and one click makes them quiet
+- Typing pumps up pets that lost air (the game only counts presses, never what you type)
+- Ambient tapes that change the weather on the desk island
+- Postcards: mail a pet to a Steam friend, with a secret note inside
 - Buy once, no microtransactions, 6 languages
 
 TRAILER
@@ -33,7 +35,7 @@ Watermark-free 4K file: https://drive.google.com/drive/folders/1Wl00Z8PWcSEPmy_J
 You are welcome to repost, cut or re-edit the trailer and use any asset in this kit for coverage.
 
 AI DISCLOSURE (same as on Steam)
-Some 2D art assets in the game and on the store page (such as stamps, frames, icons, achievement icons and some UI decorations) and one in-game music track (the cassette tape 'Westward Dash') were created with the help of AI tools, then selected and edited by the developer. All gameplay, balloon toons, 3D models, code and game design are made by the developer. The game does not generate any AI content while you play.
+Some 2D art assets in the game and on the store page (such as stamps, frames, icons, achievement icons and some UI decorations) were created with the help of AI tools, then selected and edited by the developer. Translations other than Simplified Chinese were produced with AI and reviewed by the developer. All gameplay, balloon pets, 3D models and game design are made by the developer. The game does not generate any AI content while you play.
 
 SOCIALS
 YouTube:   https://www.youtube.com/@MarsPaladin
@@ -45,7 +47,7 @@ Bilibili:  https://space.bilibili.com/7131481
 IN THIS ZIP
 logo/         Twistoon logo (transparent PNG) and app icon
 capsules/     Steam capsule art (main, header, vertical, library)
-screenshots/  10 in-game screenshots, 1920x1080
+screenshots/  8 in-game screenshots, 1920x1080
 trailer/      Trailer thumbnail, 1920x1080
 
 (c) 2026 Mars Paladin LLC. Twistoon is a trademark of Mars Paladin LLC.

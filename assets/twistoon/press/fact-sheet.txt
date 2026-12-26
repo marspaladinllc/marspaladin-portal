@@ -12,7 +12,7 @@ Genre:         Cozy desktop companion / creative sandbox
 Languages:     English, Simplified Chinese, Traditional Chinese, Japanese, Korean, Russian
 Steam:         https://store.steampowered.com/app/5474870/
 Website:       https://marspaladin.com/twistoon/
-Press contact: hello@marspaladin.com
+Press contact: support@marspaladin.com
 
 SHORT DESCRIPTION
 Twist balloon pets that come alive on your desktop while you work or relax. Resize them from big to small, click right through to your apps, chill to ASMR tapes that change the weather, and mail your friends your handmade pets as postcards with secret whispers inside.
